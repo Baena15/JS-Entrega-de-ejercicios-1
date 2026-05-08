@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejercicio 9 — Lista de Tareas</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="exercise-container">
+    <header class="exercise-header">
+      <a href="index.html" class="back-btn">← Volver</a>
+      <h1 class="exercise-title">Lista de Tareas</h1>
+    </header>
+
+    <div class="exercise-box">
+      <div class="flex-row">
+        <input type="text" id="taskInput" placeholder="Nueva tarea...">
+        <button id="btnAddTask" class="btn btn-primary">Agregar</button>
+      </div>
+
+      <ul id="taskList" class="item-list"></ul>
+
+      <div class="text-center mt-2">
+        <button id="btnClearCompleted" class="btn btn-danger btn-sm">Limpiar tareas completadas</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js_ejercicio9.js"></script>
+</body>
+</html>

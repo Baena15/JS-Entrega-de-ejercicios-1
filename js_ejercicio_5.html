@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejercicio 5 — Calculadora Sencilla</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="exercise-container">
+    <header class="exercise-header">
+      <a href="index.html" class="back-btn">← Volver</a>
+      <h1 class="exercise-title">Calculadora Sencilla</h1>
+    </header>
+
+    <div class="exercise-box">
+      <div class="flex-col">
+        <input type="number" id="num1" placeholder="Primer número">
+        <input type="number" id="num2" placeholder="Segundo número">
+
+        <div class="flex-row" style="justify-content: center;">
+          <button class="btn btn-primary" data-op="add">Sumar</button>
+          <button class="btn btn-primary" data-op="subtract">Restar</button>
+          <button class="btn btn-primary" data-op="multiply">Multiplicar</button>
+          <button class="btn btn-primary" data-op="divide">Dividir</button>
+        </div>
+      </div>
+
+      <div id="calcResult" class="result-box mt-2">Resultado: —</div>
+      <p id="calcError" class="text-center text-danger mt-1" style="color: #ef4444; display: none;"></p>
+    </div>
+  </div>
+
+  <script src="js_ejercicio5.js"></script>
+</body>
+</html>

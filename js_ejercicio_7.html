@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejercicio 7 — Generador de Contraseñas</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="exercise-container">
+    <header class="exercise-header">
+      <a href="index.html" class="back-btn">← Volver</a>
+      <h1 class="exercise-title">Generador de Contraseñas</h1>
+    </header>
+
+    <div class="exercise-box">
+      <div class="flex-col">
+        <input type="number" id="passLength" placeholder="Longitud de la contraseña (mínimo 4)" min="1">
+        <button id="btnGenerate" class="btn btn-primary">Generar contraseña</button>
+      </div>
+
+      <div id="passwordResult" class="result-box mt-2" style="font-family: monospace; font-size: 1.3rem; word-break: break-all;">—</div>
+      <p id="passError" class="text-center mt-1" style="color: #ef4444; display: none;"></p>
+    </div>
+  </div>
+
+  <script src="js_ejercicio7.js"></script>
+</body>
+</html>
